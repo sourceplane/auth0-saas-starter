@@ -1,5 +1,11 @@
 # auth0-saas-starter
 
+<!-- orunbase:about:start -->
+> **An [Orunbase](https://orunbase.com) baseline.** Orunbase is the foundation for your software factory. Each baseline is a well-architected starting point for one stack and its business logic. Its standards, guardrails and pipelines are written down as intent with [orun](https://github.com/sourceplane/orun), platform discipline as code. Coding agents do their best work with full context and clear guardrails, so here they get both and move freely within your platform's standards.
+>
+> **[Build auth0-saas-starter on Orunbase →](https://orunbase.com/baselines/auth0-saas-starter/)** · [Browse all baselines](https://orunbase.com/baselines/) · [orun docs](https://orun.dev/)
+<!-- orunbase:about:end -->
+
 Auth0's [B2B SaaS starter](https://github.com/auth0-developer-hub/auth0-b2b-saas-starter)
 (Vercel's "SaaStart: Auth0 + Next.js SaaS Starter Kit" template) — sign-up
 that creates an organization, members, invitations and roles, self-service
